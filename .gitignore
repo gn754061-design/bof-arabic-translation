@@ -1,11 +1,29 @@
-# Binary/ROM files
+﻿# secrets
+.env
+kilo.json
+*.key
+*.pem
+
+# game data - never distribute
 *.gba
+*.iso
+*.bin
+*.exe
 *.sav
+*.zip
+*.rar
+*.7z
 
-# Log files
-*.txt
+# build artefacts
+__pycache__/
+*.pyc
+node_modules/
 *.log
+*.tmp
+*.bak
+deep_scan_results.json
 
-# OS files
-.DS_Store
-Thumbs.db
+# raw extracted game text (copyrighted)
+all_story_english.json
+*_english.json
+work/

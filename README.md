@@ -1,4 +1,11 @@
-﻿# Breath of Fire - Arabic Font and Tooling
+![Banner](screenshots/repo_banner.png)
+
+# Breath of Fire - Arabic Font and Tooling
+
+[![Status](https://img.shields.io/badge/Status-Complete-brightgreen.svg)]()
+[![Platform](https://img.shields.io/badge/Platform-GBA-informational.svg)]()
+[![Language: Arabic](https://img.shields.io/badge/Language-Arabic%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-gold.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Font pipeline and tooling for the Arabic fan translation of *Breath of Fire* (GBA).
 
